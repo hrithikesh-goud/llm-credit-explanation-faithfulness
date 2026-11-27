@@ -8,3 +8,5 @@ data/val.csv
 data/test.csv
 *.docx
 *.pdf
+models/
+results/
